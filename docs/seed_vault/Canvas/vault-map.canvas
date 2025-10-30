@@ -1,0 +1,1 @@
+{"nodes": [{"id": "center", "type": "file", "file": "Monolith Atlas.md"}, {"id": "proj", "type": "file", "file": "Projects/Roadmap.md"}, {"id": "daily", "type": "file", "file": "Daily/2024-07-14.md"}], "edges": [{"from": "center", "to": "proj"}, {"from": "center", "to": "daily"}]}

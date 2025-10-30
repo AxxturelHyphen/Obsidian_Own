@@ -1,3 +1,3 @@
-# Seed Vault Placeholder
+# Monolith Seed Vault
 
-The production vault will include a rich set of example notes. This placeholder exists so future work can add Markdown documents.
+This vault ships with the Monolith Notes app for demos and tests.

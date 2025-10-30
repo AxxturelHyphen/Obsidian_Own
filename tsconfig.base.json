@@ -10,6 +10,18 @@
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "allowSyntheticDefaultImports": true,
-    "baseUrl": "."
+    "baseUrl": ".",
+    "paths": {
+      "@monolith/editor": ["packages/editor/src"],
+      "@monolith/editor/*": ["packages/editor/src/*"],
+      "@monolith/markdown": ["packages/markdown/src"],
+      "@monolith/markdown/*": ["packages/markdown/src/*"],
+      "@monolith/parser": ["packages/parser/src"],
+      "@monolith/parser/*": ["packages/parser/src/*"],
+      "@monolith/indexer": ["packages/indexer/src"],
+      "@monolith/indexer/*": ["packages/indexer/src/*"],
+      "@monolith/fs": ["packages/fs/src"],
+      "@monolith/fs/*": ["packages/fs/src/*"]
+    }
   }
 }

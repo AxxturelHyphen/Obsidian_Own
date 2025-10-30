@@ -1,33 +1,45 @@
-# Monolith Notes Quickstart
+# Quickstart
 
-This document explains how to set up the Monolith Notes workspace during the early scaffolding phase.
+Follow these steps to get Monolith Notes running locally.
 
-## Prerequisites
+## 1. Install prerequisites
 
-- [Node.js](https://nodejs.org) 20+
-- [pnpm](https://pnpm.io) 8+
+1. Install Node.js 20 or newer (use [nvm](https://github.com/nvm-sh/nvm) for convenience).
+2. Enable pnpm via Corepack:
+   ```bash
+   corepack enable
+   corepack prepare pnpm@latest --activate
+   ```
 
-## Install
+## 2. Install workspace dependencies
 
 ```bash
 pnpm install
 ```
 
-## Develop
-
-Run the Electron development shell:
+## 3. Launch the desktop app
 
 ```bash
-pnpm dev
+pnpm --filter desktop-app dev
 ```
 
-Run the Next.js web preview:
+Optional: point the app at your own vault before launching.
 
 ```bash
-cd apps/web
-pnpm dev
+export MONOLITH_VAULT_PATH=/absolute/path/to/your/vault
 ```
 
-## Tests
+## 4. Launch the web client
 
-Unit tests and e2e suites are not yet implemented. The `pnpm test` command is wired for future coverage.
+```bash
+pnpm --filter web-app dev
+# open http://localhost:3000
+```
+
+## 5. Run unit tests (editor package)
+
+```bash
+pnpm --filter @monolith/editor test
+```
+
+For a deeper explanation of the architecture and workflows, read the updated [README](../README.md) and [ARCHITECTURE](ARCHITECTURE.md) guides.
