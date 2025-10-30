@@ -1,0 +1,6 @@
+/* Placeholder snippet for spacing tokens */
+:root {
+  --monolith-spacing-xs: 4px;
+  --monolith-spacing-sm: 8px;
+  --monolith-spacing-md: 12px;
+}

@@ -1,0 +1,6 @@
+/* Placeholder snippet for typography scale */
+:root {
+  --monolith-font-size-sm: 0.875rem;
+  --monolith-font-size-base: 1rem;
+  --monolith-font-size-lg: 1.25rem;
+}
