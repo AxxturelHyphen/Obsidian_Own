@@ -1,0 +1,21 @@
+{
+  "name": "monolith-notes",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first Obsidian-style note app with original branding.",
+  "scripts": {
+    "clean": "rimraf node_modules **/node_modules",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint",
+    "format": "pnpm -r run format",
+    "e2e": "pnpm --filter monolith-e2e test",
+    "package": "pnpm --filter desktop-app package",
+    "dev": "pnpm --filter desktop-app dev",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "husky": "^9.0.0",
+    "rimraf": "^5.0.0"
+  }
+}

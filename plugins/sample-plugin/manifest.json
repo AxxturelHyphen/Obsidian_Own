@@ -1,0 +1,6 @@
+{
+  "id": "sample-plugin",
+  "name": "Sample Plugin",
+  "version": "0.1.0",
+  "entry": "dist/index.js"
+}
